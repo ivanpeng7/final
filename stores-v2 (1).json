@@ -1,0 +1,1213 @@
+[
+  {
+    "id": 1,
+    "name": "曜日 Party Cafe & Bistro",
+    "category": "restaurant",
+    "address": "臺北市大安區仁愛路四段345巷4弄2號",
+    "district": "東區 / 國父紀念館",
+    "lat": 25.0382,
+    "lng": 121.5541,
+    "tags": {
+      "is_ground_friendly": true,
+      "need_stroller_or_bag": false,
+      "large_dog_friendly": true,
+      "indoor_allowed": true,
+      "has_pet_menu": true,
+      "free_water_bowl": true,
+      "seat_allowed": true,
+      "has_resident_pet": true,
+      "pet_type": "店狗 (法鬥)",
+      "accept_reservation": true,
+      "late_night": true,
+      "time_limit": false,
+      "has_wifi_power": true
+    },
+    "note": "大安區寵物友善指標餐酒館，設有雙層防逃門，提供鮮食排餐與寵物水碗。",
+    "photo_url": "https://maps.googleapis.com/maps/api/streetview?size=600x400&location=25.0382,121.5541&fov=90&key=YOUR_API_KEY",
+    "phone": "02-2776-3430",
+    "opening_hours": "11:30 - 22:00 (五六至 23:00)",
+    "time_limit_desc": "平日不限時，假日客滿限時 2 小時",
+    "cuisine_type": "餐酒館",
+    "is_favorite": false,
+    "friendly_rating_stars": 5.0,
+    "reviews": [
+      {
+        "id": "r_1_1",
+        "author": "薩摩耶拔拔小林",
+        "rating": 5,
+        "date": "2026-11-20",
+        "content": "帶毛孩來吃生日鮮食排餐，大狗狗可以牽繩落地跟坐椅子，店員超級親切！"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Takeout Burger & Cafe 延吉店",
+    "category": "restaurant",
+    "address": "臺北市大安區延吉街160巷5-3號",
+    "district": "東區 / 國父紀念館",
+    "lat": 25.0392,
+    "lng": 121.5562,
+    "tags": {
+      "is_ground_friendly": true,
+      "need_stroller_or_bag": false,
+      "large_dog_friendly": true,
+      "indoor_allowed": true,
+      "has_pet_menu": false,
+      "free_water_bowl": true,
+      "seat_allowed": false,
+      "has_resident_pet": true,
+      "pet_type": "店貓 (2隻)",
+      "accept_reservation": true,
+      "late_night": true,
+      "time_limit": false,
+      "has_wifi_power": true
+    },
+    "note": "美式漢堡咖啡館，營業至 23:30，店內有兩隻親人店貓駐店。",
+    "photo_url": "https://maps.googleapis.com/maps/api/streetview?size=600x400&location=25.0392,121.5562&fov=90&key=YOUR_API_KEY",
+    "phone": "02-8771-9240",
+    "opening_hours": "11:00 - 23:30",
+    "time_limit_desc": "平日不限時，假日客滿限時 90 分鐘",
+    "cuisine_type": "美式漢堡",
+    "is_favorite": false,
+    "friendly_rating_stars": 4.0,
+    "reviews": [
+      {
+        "id": "r_2_1",
+        "author": "邊境控阿哲",
+        "rating": 4,
+        "date": "2026-11-05",
+        "content": "店貓非常不怕狗，狗狗牽繩落地也很OK，漢堡多汁好吃，營業到滿晚的。"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Toast Chat",
+    "category": "cafe",
+    "address": "臺北市大安區光復南路290巷58號",
+    "district": "東區 / 國父紀念館",
+    "lat": 25.0387,
+    "lng": 121.5569,
+    "tags": {
+      "is_ground_friendly": false,
+      "need_stroller_or_bag": true,
+      "large_dog_friendly": false,
+      "indoor_allowed": true,
+      "has_pet_menu": false,
+      "free_water_bowl": false,
+      "seat_allowed": false,
+      "has_resident_pet": true,
+      "pet_type": "店貓 (5隻)",
+      "accept_reservation": true,
+      "late_night": false,
+      "time_limit": false,
+      "has_wifi_power": true
+    },
+    "note": "東區知名貓咪早午餐，店內有 5 隻店貓，不限時且提供插座。",
+    "photo_url": "https://maps.googleapis.com/maps/api/streetview?size=600x400&location=25.0387,121.5569&fov=90&key=YOUR_API_KEY",
+    "phone": "02-2721-5661",
+    "opening_hours": "12:00 - 22:00",
+    "time_limit_desc": "全天不限時",
+    "cuisine_type": "早午餐 / 貓咖啡",
+    "is_favorite": false,
+    "friendly_rating_stars": 1.0,
+    "reviews": [
+      {
+        "id": "r_3_1",
+        "author": "貓奴小晴",
+        "rating": 4,
+        "date": "2026-09-28",
+        "content": "店貓們超級活潑！帶自家主子放在提籠裡用餐，環境舒服不限時。"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Greedy Bistronomy Cafe",
+    "category": "restaurant",
+    "address": "臺北市大安區光復南路308巷42號",
+    "district": "東區 / 國父紀念館",
+    "lat": 25.0378,
+    "lng": 121.5567,
+    "tags": {
+      "is_ground_friendly": true,
+      "need_stroller_or_bag": false,
+      "large_dog_friendly": true,
+      "indoor_allowed": true,
+      "has_pet_menu": false,
+      "free_water_bowl": true,
+      "seat_allowed": true,
+      "has_resident_pet": false,
+      "accept_reservation": true,
+      "late_night": true,
+      "time_limit": false,
+      "has_wifi_power": false
+    },
+    "note": "餐點品質極高的高人氣餐酒館，氣氛佳且對大型犬非常熱情友好。",
+    "photo_url": "https://maps.googleapis.com/maps/api/streetview?size=600x400&location=25.0378,121.5567&fov=90&key=YOUR_API_KEY",
+    "phone": "02-2752-0339",
+    "opening_hours": "12:00 - 01:00 (五六至 02:00)",
+    "time_limit_desc": "客滿限時 2 小時",
+    "cuisine_type": "餐酒館",
+    "is_favorite": false,
+    "friendly_rating_stars": 4.5,
+    "reviews": [
+      {
+        "id": "r_4_1",
+        "author": "哈士奇二哥",
+        "rating": 5,
+        "date": "2026-10-30",
+        "content": "大狗狗給進室內落地還主動倒水，餐酒館氣氛棒，調酒跟燉飯都很有水準。"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "GOHAN 御膳米飯",
+    "category": "restaurant",
+    "address": "臺北市大安區延吉街137巷18號",
+    "district": "東區 / 國父紀念館",
+    "lat": 25.0415,
+    "lng": 121.5552,
+    "tags": {
+      "is_ground_friendly": true,
+      "need_stroller_or_bag": false,
+      "large_dog_friendly": true,
+      "indoor_allowed": true,
+      "has_pet_menu": false,
+      "free_water_bowl": true,
+      "seat_allowed": false,
+      "has_resident_pet": false,
+      "accept_reservation": true,
+      "late_night": false,
+      "time_limit": false,
+      "has_wifi_power": true
+    },
+    "note": "日式米飯定食專賣店，寵物牽繩即可入內落地陪伴用餐。",
+    "photo_url": "https://maps.googleapis.com/maps/api/streetview?size=600x400&location=25.0415,121.5552&fov=90&key=YOUR_API_KEY",
+    "phone": "02-2778-0076",
+    "opening_hours": "11:30 - 14:00, 17:30 - 21:00",
+    "time_limit_desc": "限時 90 分鐘",
+    "cuisine_type": "日式定食",
+    "is_favorite": false,
+    "friendly_rating_stars": 4.0,
+    "reviews": [
+      {
+        "id": "r_5_1",
+        "author": "米克斯小黑媽媽",
+        "rating": 4,
+        "date": "2026-08-19",
+        "content": "米飯可以免費續，毛孩牽繩乖乖坐在桌邊就可以，店員很客氣。"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "無聊咖啡 AMBI-CAFE",
+    "category": "cafe",
+    "address": "臺北市大安區敦化南路一段187巷37號B1",
+    "district": "東區 / 忠孝敦化",
+    "lat": 25.0423,
+    "lng": 121.5516,
+    "tags": {
+      "is_ground_friendly": false,
+      "need_stroller_or_bag": true,
+      "large_dog_friendly": false,
+      "indoor_allowed": true,
+      "has_pet_menu": false,
+      "free_water_bowl": true,
+      "seat_allowed": false,
+      "has_resident_pet": true,
+      "pet_type": "店狐獴/店狐狸",
+      "accept_reservation": true,
+      "late_night": false,
+      "time_limit": false,
+      "has_wifi_power": true
+    },
+    "note": "300坪超大網美空間，寵物需放置推車或提籠內入座。",
+    "photo_url": "https://maps.googleapis.com/maps/api/streetview?size=600x400&location=25.0423,121.5516&fov=90&key=YOUR_API_KEY",
+    "phone": "02-2775-1117",
+    "opening_hours": "12:00 - 20:30",
+    "time_limit_desc": "無候位時不限時，客滿限時 2 小時",
+    "cuisine_type": "甜點 / 網美咖啡",
+    "is_favorite": false,
+    "friendly_rating_stars": 1.0,
+    "reviews": [
+      {
+        "id": "r_6_1",
+        "author": "貴賓犬奶油爸",
+        "rating": 4,
+        "date": "2026-09-12",
+        "content": "空間超大好拍照！狗狗放在推車裡推著逛很輕鬆，甜點表現不錯。"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "CRO#FEE 咖啡井 復興店",
+    "category": "cafe",
+    "address": "臺北市大安區復興南路一段107巷5弄27號",
+    "district": "忠孝復興",
+    "lat": 25.0435,
+    "lng": 121.5451,
+    "tags": {
+      "is_ground_friendly": true,
+      "need_stroller_or_bag": false,
+      "large_dog_friendly": true,
+      "indoor_allowed": true,
+      "has_pet_menu": false,
+      "free_water_bowl": true,
+      "seat_allowed": false,
+      "has_resident_pet": true,
+      "pet_type": "店狗 OREO (黑貴賓)",
+      "accept_reservation": true,
+      "late_night": false,
+      "time_limit": false,
+      "has_wifi_power": true
+    },
+    "note": "韓系純白風格質感咖啡廳，店狗黑貴賓 OREO 常駐接待。",
+    "photo_url": "https://maps.googleapis.com/maps/api/streetview?size=600x400&location=25.0435,121.5451&fov=90&key=YOUR_API_KEY",
+    "phone": "02-2776-5589",
+    "opening_hours": "09:00 - 18:00",
+    "time_limit_desc": "全天不限時",
+    "cuisine_type": "韓系咖啡",
+    "is_favorite": false,
+    "friendly_rating_stars": 4.0,
+    "reviews": [
+      {
+        "id": "r_7_1",
+        "author": "柯基短腿哥",
+        "rating": 4,
+        "date": "2026-11-18",
+        "content": "不限時又有插座，店狗黑貴賓很客氣會來招呼，可頌瓦芙超讚！"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "COSTUMICE CAFE",
+    "category": "cafe",
+    "address": "臺北市大安區忠孝東路四段223巷71弄6號",
+    "district": "東區 / 忠孝敦化",
+    "lat": 25.0418,
+    "lng": 121.5528,
+    "tags": {
+      "is_ground_friendly": true,
+      "need_stroller_or_bag": false,
+      "large_dog_friendly": true,
+      "indoor_allowed": true,
+      "has_pet_menu": false,
+      "free_water_bowl": true,
+      "seat_allowed": true,
+      "has_resident_pet": false,
+      "accept_reservation": true,
+      "late_night": true,
+      "time_limit": false,
+      "has_wifi_power": true
+    },
+    "note": "東區綠意庭院風格咖啡餐酒館，寵物可落地、可上椅子，營業至夜間 00:00。",
+    "photo_url": "https://maps.googleapis.com/maps/api/streetview?size=600x400&location=25.0418,121.5528&fov=90&key=YOUR_API_KEY",
+    "phone": "02-2711-8086",
+    "opening_hours": "13:00 - 00:00 (五六至 01:00)",
+    "time_limit_desc": "平日不限時，假日限時 2.5 小時",
+    "cuisine_type": "酒吧 / 咖啡",
+    "is_favorite": false,
+    "friendly_rating_stars": 4.5,
+    "reviews": [
+      {
+        "id": "r_8_1",
+        "author": "黃金獵犬麥斯爸",
+        "rating": 5,
+        "date": "2026-10-02",
+        "content": "東區難得大型犬可以舒適坐室內的好地方！戶外庭院氣氛超好。"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "給海 Get High Seafood Bistro",
+    "category": "restaurant",
+    "address": "臺北市大安區敦化南路一段160巷42號",
+    "district": "東區 / 忠孝敦化",
+    "lat": 25.0431,
+    "lng": 121.5498,
+    "tags": {
+      "is_ground_friendly": true,
+      "need_stroller_or_bag": false,
+      "large_dog_friendly": true,
+      "indoor_allowed": true,
+      "has_pet_menu": false,
+      "free_water_bowl": true,
+      "seat_allowed": false,
+      "has_resident_pet": false,
+      "accept_reservation": true,
+      "late_night": true,
+      "time_limit": false,
+      "has_wifi_power": false
+    },
+    "note": "海鮮餐酒館，歡迎帶寵物入內，繫牽繩即可落地。",
+    "photo_url": "https://maps.googleapis.com/maps/api/streetview?size=600x400&location=25.0431,121.5498&fov=90&key=YOUR_API_KEY",
+    "phone": "02-2711-2241",
+    "opening_hours": "17:30 - 01:00",
+    "time_limit_desc": "限時 2 小時",
+    "cuisine_type": "餐酒館",
+    "is_favorite": false,
+    "friendly_rating_stars": 4.0,
+    "reviews": [
+      {
+        "id": "r_9_1",
+        "author": "法鬥皮皮麻",
+        "rating": 4,
+        "date": "2026-09-05",
+        "content": "生蠔與海鮮盤超新鮮，帶狗狗來聚餐完全沒壓力。"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "初衣食午 One Fifteen Cafe",
+    "category": "cafe",
+    "address": "臺北市大安區大安路一段92號",
+    "district": "忠孝復興",
+    "lat": 25.0412,
+    "lng": 121.5472,
+    "tags": {
+      "is_ground_friendly": false,
+      "need_stroller_or_bag": true,
+      "large_dog_friendly": false,
+      "indoor_allowed": true,
+      "has_pet_menu": false,
+      "free_water_bowl": false,
+      "seat_allowed": false,
+      "has_resident_pet": false,
+      "accept_reservation": true,
+      "late_night": false,
+      "time_limit": false,
+      "has_wifi_power": true
+    },
+    "note": "夢幻絕美玻璃屋早午餐，寵物需置於袋中或推車內不露頭。",
+    "photo_url": "https://maps.googleapis.com/maps/api/streetview?size=600x400&location=25.0412,121.5472&fov=90&key=YOUR_API_KEY",
+    "phone": "02-8773-0115",
+    "opening_hours": "11:30 - 21:00",
+    "time_limit_desc": "限時 2 小時",
+    "cuisine_type": "早午餐 / 下午茶",
+    "is_favorite": false,
+    "friendly_rating_stars": 1.0,
+    "reviews": [
+      {
+        "id": "r_10_1",
+        "author": "馬爾濟斯公主",
+        "rating": 4,
+        "date": "2026-08-11",
+        "content": "玻璃屋採光極佳，狗狗全程在推車裡不露頭，環境優雅適合拍照。"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "貓狗冰室",
+    "category": "dessert",
+    "address": "臺北市大安區仁愛路四段300巷26弄31號",
+    "district": "信義安和 / 東區",
+    "lat": 25.0361,
+    "lng": 121.5532,
+    "tags": {
+      "is_ground_friendly": true,
+      "need_stroller_or_bag": false,
+      "large_dog_friendly": true,
+      "indoor_allowed": true,
+      "has_pet_menu": false,
+      "free_water_bowl": true,
+      "seat_allowed": true,
+      "has_resident_pet": true,
+      "pet_type": "店貓店狗",
+      "accept_reservation": true,
+      "late_night": true,
+      "time_limit": false,
+      "has_wifi_power": false
+    },
+    "note": "傳統刨冰與甜品專賣店，名稱即標榜寵物友善，可牽繩落地。",
+    "photo_url": "https://maps.googleapis.com/maps/api/streetview?size=600x400&location=25.0361,121.5532&fov=90&key=YOUR_API_KEY",
+    "phone": "02-2708-3160",
+    "opening_hours": "12:00 - 23:00",
+    "time_limit_desc": "全天不限時",
+    "cuisine_type": "傳統冰品 / 甜點",
+    "is_favorite": false,
+    "friendly_rating_stars": 4.5,
+    "reviews": [
+      {
+        "id": "r_11_1",
+        "author": "拉布拉多波波爸",
+        "rating": 5,
+        "date": "2026-11-28",
+        "content": "老闆自己養貓狗，對大狗狗超級熱情！免費招待寵物無糖羊奶冰沙！"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "become brunch",
+    "category": "cafe",
+    "address": "臺北市大安區信義路四段30巷50弄3號",
+    "district": "信義安和",
+    "lat": 25.0321,
+    "lng": 121.5483,
+    "tags": {
+      "is_ground_friendly": true,
+      "need_stroller_or_bag": false,
+      "large_dog_friendly": false,
+      "indoor_allowed": true,
+      "has_pet_menu": true,
+      "free_water_bowl": true,
+      "seat_allowed": true,
+      "has_resident_pet": false,
+      "accept_reservation": true,
+      "late_night": false,
+      "time_limit": false,
+      "has_wifi_power": true
+    },
+    "note": "熱門純白玻璃屋陽光早午餐，提供專屬毛孩鮮食與水碗。",
+    "photo_url": "https://maps.googleapis.com/maps/api/streetview?size=600x400&location=25.0321,121.5483&fov=90&key=YOUR_API_KEY",
+    "phone": "02-2700-8200",
+    "opening_hours": "09:00 - 17:00",
+    "time_limit_desc": "限時 90 分鐘",
+    "cuisine_type": "純白早午餐",
+    "is_favorite": false,
+    "friendly_rating_stars": 4.5,
+    "reviews": [
+      {
+        "id": "r_12_1",
+        "author": "雪納瑞布丁麻",
+        "rating": 5,
+        "date": "2026-11-15",
+        "content": "點了寵物雞肉炒蛋，狗狗吃得超開心！環境乾淨優雅給 100 分！"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Fur Sure Caf'e",
+    "category": "cafe",
+    "address": "臺北市大安區文昌街206號",
+    "district": "信義安和",
+    "lat": 25.0312,
+    "lng": 121.5521,
+    "tags": {
+      "is_ground_friendly": true,
+      "need_stroller_or_bag": false,
+      "large_dog_friendly": true,
+      "indoor_allowed": true,
+      "has_pet_menu": true,
+      "free_water_bowl": true,
+      "seat_allowed": false,
+      "has_resident_pet": false,
+      "accept_reservation": true,
+      "late_night": false,
+      "time_limit": false,
+      "has_wifi_power": true
+    },
+    "note": "文昌街質感早午餐，對毛孩極度熱情，會主動提供水碗與小零嘴。",
+    "photo_url": "https://maps.googleapis.com/maps/api/streetview?size=600x400&location=25.0312,121.5521&fov=90&key=YOUR_API_KEY",
+    "phone": "02-2700-8622",
+    "opening_hours": "10:00 - 19:00",
+    "time_limit_desc": "全天不限時",
+    "cuisine_type": "早午餐",
+    "is_favorite": false,
+    "friendly_rating_stars": 5.0,
+    "reviews": [
+      {
+        "id": "r_13_1",
+        "author": "傑克羅素巧克爸",
+        "rating": 5,
+        "date": "2026-10-22",
+        "content": "店員一進門就送狗狗手工小肉乾！座位很寬敞舒適。"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "name": "舒服生活 Truffles Living",
+    "category": "cafe",
+    "address": "臺北市大安區文昌街66號",
+    "district": "信義安和",
+    "lat": 25.0315,
+    "lng": 121.5488,
+    "tags": {
+      "is_ground_friendly": true,
+      "need_stroller_or_bag": false,
+      "large_dog_friendly": true,
+      "indoor_allowed": true,
+      "has_pet_menu": false,
+      "free_water_bowl": true,
+      "seat_allowed": true,
+      "has_resident_pet": false,
+      "accept_reservation": true,
+      "late_night": false,
+      "time_limit": true,
+      "has_wifi_power": true
+    },
+    "note": "歐洲古董電影劇組風格空間，寵物可落地、可坐椅子。",
+    "photo_url": "https://maps.googleapis.com/maps/api/streetview?size=600x400&location=25.0315,121.5488&fov=90&key=YOUR_API_KEY",
+    "phone": "02-2708-8388",
+    "opening_hours": "12:00 - 20:00",
+    "time_limit_desc": "全天不限時",
+    "cuisine_type": "古董咖啡 / 簡餐",
+    "is_favorite": false,
+    "friendly_rating_stars": 4.5,
+    "reviews": [
+      {
+        "id": "r_14_1",
+        "author": "秋田犬熊熊麻",
+        "rating": 5,
+        "date": "2026-09-30",
+        "content": "古董傢俱超夢幻，空間很大秋田躺著很舒服，不限時工作非常推薦。"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "牛口水 Yamouth",
+    "category": "cafe",
+    "address": "臺北市大安區通化街173巷21號",
+    "district": "六張犁 / 通化街",
+    "lat": 25.0278,
+    "lng": 121.5539,
+    "tags": {
+      "is_ground_friendly": true,
+      "need_stroller_or_bag": false,
+      "large_dog_friendly": false,
+      "indoor_allowed": true,
+      "has_pet_menu": false,
+      "free_water_bowl": true,
+      "seat_allowed": false,
+      "has_resident_pet": false,
+      "accept_reservation": true,
+      "late_night": false,
+      "time_limit": true,
+      "has_wifi_power": true
+    },
+    "note": "老宅改建輕食咖啡館，氣氛溫馨，寵物繫牽繩可落地。",
+    "photo_url": "https://maps.googleapis.com/maps/api/streetview?size=600x400&location=25.0278,121.5539&fov=90&key=YOUR_API_KEY",
+    "phone": "02-2732-5535",
+    "opening_hours": "10:30 - 19:00",
+    "time_limit_desc": "平日不限時，假日限時 2 小時",
+    "cuisine_type": "老宅輕食",
+    "is_favorite": false,
+    "friendly_rating_stars": 3.0,
+    "reviews": [
+      {
+        "id": "r_15_1",
+        "author": "米格魯樂樂爸",
+        "rating": 4,
+        "date": "2026-11-02",
+        "content": "老宅氣氛好，可頌超級酥脆！帶米格魯去坐在二樓很舒服。"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "青峰狗活動區",
+    "category": "park",
+    "address": "臺北市大安區辛亥路三段157巷 (青峰公園內)",
+    "district": "捷運麟光站",
+    "lat": 25.0205,
+    "lng": 121.5501,
+    "tags": {
+      "is_ground_friendly": true,
+      "need_stroller_or_bag": false,
+      "large_dog_friendly": true,
+      "indoor_allowed": false,
+      "has_pet_menu": false,
+      "free_water_bowl": true,
+      "seat_allowed": false,
+      "has_resident_pet": false,
+      "accept_reservation": false,
+      "late_night": true,
+      "time_limit": true,
+      "has_wifi_power": false
+    },
+    "note": "大安區唯一雙層防逃門專屬圍籬狗公園，設有清洗台與狗便袋。",
+    "photo_url": "https://maps.googleapis.com/maps/api/streetview?size=600x400&location=25.0205,121.5501&fov=90&key=YOUR_API_KEY",
+    "phone": "02-2788-4100 (動保處)",
+    "opening_hours": "24 小時開放",
+    "time_limit_desc": "全天不限時",
+    "cuisine_type": "專屬狗公園",
+    "is_favorite": false,
+    "friendly_rating_stars": 5.0,
+    "reviews": [
+      {
+        "id": "r_16_1",
+        "author": "邊境牧羊犬奔奔爸",
+        "rating": 5,
+        "date": "2026-12-01",
+        "content": "草地乾淨，雙層閘門很安全，大狗狗可以解開牽繩甩尾奔跑！"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Muko Brunch",
+    "category": "cafe",
+    "address": "臺北市大安區金華街183巷8號",
+    "district": "捷運東門站",
+    "lat": 25.0318,
+    "lng": 121.5283,
+    "tags": {
+      "is_ground_friendly": true,
+      "need_stroller_or_bag": false,
+      "large_dog_friendly": false,
+      "indoor_allowed": true,
+      "has_pet_menu": false,
+      "free_water_bowl": true,
+      "seat_allowed": false,
+      "has_resident_pet": false,
+      "accept_reservation": true,
+      "late_night": false,
+      "time_limit": false,
+      "has_wifi_power": true
+    },
+    "note": "永康街商圈超熱門採光網美早午餐，寵物繫牽繩可入內落地。",
+    "photo_url": "https://maps.googleapis.com/maps/api/streetview?size=600x400&location=25.0318,121.5283&fov=90&key=YOUR_API_KEY",
+    "phone": "02-2393-7098",
+    "opening_hours": "09:00 - 17:00",
+    "time_limit_desc": "限時 90 分鐘",
+    "cuisine_type": "採光早午餐",
+    "is_favorite": false,
+    "friendly_rating_stars": 3.0,
+    "reviews": [
+      {
+        "id": "r_17_1",
+        "author": "博美犬糖糖麻",
+        "rating": 4,
+        "date": "2026-10-18",
+        "content": "早午餐拼盤很澎湃，室內光線拍照很好看，帶博美去很順利。"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Les Piccola",
+    "category": "restaurant",
+    "address": "臺北市大安區金華街164巷5號",
+    "district": "金華街 / 東門站",
+    "lat": 25.0315,
+    "lng": 121.5278,
+    "tags": {
+      "is_ground_friendly": false,
+      "need_stroller_or_bag": true,
+      "large_dog_friendly": false,
+      "indoor_allowed": true,
+      "has_pet_menu": false,
+      "free_water_bowl": false,
+      "seat_allowed": false,
+      "has_resident_pet": false,
+      "accept_reservation": true,
+      "late_night": false,
+      "time_limit": false,
+      "has_wifi_power": true
+    },
+    "note": "南法森林系質感餐酒館，寵物需置於袋中或推車內入座。",
+    "photo_url": "https://maps.googleapis.com/maps/api/streetview?size=600x400&location=25.0315,121.5278&fov=90&key=YOUR_API_KEY",
+    "phone": "02-2358-4068",
+    "opening_hours": "11:00 - 21:30",
+    "time_limit_desc": "限時 2 小時",
+    "cuisine_type": "法式餐廳",
+    "is_favorite": false,
+    "friendly_rating_stars": 1.0,
+    "reviews": [
+      {
+        "id": "r_18_1",
+        "author": "約克夏妞妞爸",
+        "rating": 4,
+        "date": "2026-07-29",
+        "content": "裝潢精緻宛如置身巴黎綠洲，需全程在提籠裡不露頭。"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "name": "光合箱子 Daylight 華視店",
+    "category": "cafe",
+    "address": "臺北市大安區光復南路280巷18號",
+    "district": "國父紀念館",
+    "lat": 25.0398,
+    "lng": 121.5561,
+    "tags": {
+      "is_ground_friendly": true,
+      "need_stroller_or_bag": false,
+      "large_dog_friendly": true,
+      "indoor_allowed": true,
+      "has_pet_menu": false,
+      "free_water_bowl": true,
+      "seat_allowed": false,
+      "has_resident_pet": false,
+      "accept_reservation": true,
+      "late_night": false,
+      "time_limit": false,
+      "has_wifi_power": true
+    },
+    "note": "主打大份量新鮮蔬食早午餐，環境寬敞，大型犬牽繩可落地。",
+    "photo_url": "https://maps.googleapis.com/maps/api/streetview?size=600x400&location=25.0398,121.5561&fov=90&key=YOUR_API_KEY",
+    "phone": "02-2719-8851",
+    "opening_hours": "09:00 - 17:30",
+    "time_limit_desc": "限時 2 小時",
+    "cuisine_type": "大份量早午餐",
+    "is_favorite": false,
+    "friendly_rating_stars": 4.0,
+    "reviews": [
+      {
+        "id": "r_19_1",
+        "author": "巨型貴賓多多麻",
+        "rating": 4,
+        "date": "2026-10-10",
+        "content": "野菜沙拉份量超巨，帶巨貴去店員安排了一樓寬敞座位。"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "name": "苔毛 Taimau",
+    "category": "cafe",
+    "address": "臺北市大安區嘉興街345號",
+    "district": "六張犁 / 大安站",
+    "lat": 25.0232,
+    "lng": 121.5523,
+    "tags": {
+      "is_ground_friendly": true,
+      "need_stroller_or_bag": false,
+      "large_dog_friendly": true,
+      "indoor_allowed": true,
+      "has_pet_menu": false,
+      "free_water_bowl": true,
+      "seat_allowed": false,
+      "has_resident_pet": false,
+      "accept_reservation": false,
+      "late_night": false,
+      "time_limit": true,
+      "has_wifi_power": true
+    },
+    "note": "擁有極美獨棟庭院的老宅咖啡，不限時且極為寧靜舒適。",
+    "photo_url": "https://maps.googleapis.com/maps/api/streetview?size=600x400&location=25.0232,121.5523&fov=90&key=YOUR_API_KEY",
+    "phone": "無電話 (請至 FB 粉專)",
+    "opening_hours": "12:00 - 19:00 (週一公休)",
+    "time_limit_desc": "全天不限時",
+    "cuisine_type": "庭院老宅咖啡",
+    "is_favorite": false,
+    "friendly_rating_stars": 4.0,
+    "reviews": [
+      {
+        "id": "r_20_1",
+        "author": "吉娃娃小波爸",
+        "rating": 4,
+        "date": "2026-11-12",
+        "content": "庭院綠植超美，三明治與咖啡水準高，全天不限時看書非常舒服。"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "name": "貳樓餐廳 師大店",
+    "category": "restaurant",
+    "address": "臺北市大安區師大路24號",
+    "district": "台師大 / 台電大樓",
+    "lat": 25.0268,
+    "lng": 121.5292,
+    "tags": {
+      "is_ground_friendly": true,
+      "need_stroller_or_bag": false,
+      "large_dog_friendly": true,
+      "indoor_allowed": true,
+      "has_pet_menu": true,
+      "free_water_bowl": true,
+      "seat_allowed": true,
+      "has_resident_pet": false,
+      "accept_reservation": true,
+      "late_night": false,
+      "time_limit": false,
+      "has_wifi_power": true
+    },
+    "note": "寵物友善第一品牌，提供免費寵物水碗與鮮食炒蛋，可落地可上椅。",
+    "photo_url": "https://maps.googleapis.com/maps/api/streetview?size=600x400&location=25.0268,121.5292&fov=90&key=YOUR_API_KEY",
+    "phone": "02-2364-1663",
+    "opening_hours": "10:00 - 21:30 (六日09:00開始)",
+    "time_limit_desc": "限時 2 小時",
+    "cuisine_type": "連鎖美式",
+    "is_favorite": false,
+    "friendly_rating_stars": 5.0,
+    "reviews": [
+      {
+        "id": "r_21_1",
+        "author": "古代牧羊犬大熊爸",
+        "rating": 5,
+        "date": "2026-12-05",
+        "content": "貳樓真的是寵物友善界天花板！一坐下就給大熊一碗免費炒蛋跟水碗。"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "name": "ALL DAY ROASTING COMPANY 師大店",
+    "category": "cafe",
+    "address": "臺北市大安區師大路105巷9號",
+    "district": "台師大 / 台電大樓",
+    "lat": 25.0242,
+    "lng": 121.5287,
+    "tags": {
+      "is_ground_friendly": true,
+      "need_stroller_or_bag": false,
+      "large_dog_friendly": true,
+      "indoor_allowed": true,
+      "has_pet_menu": false,
+      "free_water_bowl": true,
+      "seat_allowed": false,
+      "has_resident_pet": false,
+      "accept_reservation": false,
+      "late_night": false,
+      "time_limit": true,
+      "has_wifi_power": true
+    },
+    "note": "師大商圈工業風精品咖啡，無強制推車限制，寵物牽繩可落地。",
+    "photo_url": "https://maps.googleapis.com/maps/api/streetview?size=600x400&location=25.0242,121.5287&fov=90&key=YOUR_API_KEY",
+    "phone": "02-2367-8977",
+    "opening_hours": "10:00 - 18:00",
+    "time_limit_desc": "全天不限時",
+    "cuisine_type": "精品咖啡",
+    "is_favorite": false,
+    "friendly_rating_stars": 4.0,
+    "reviews": [
+      {
+        "id": "r_22_1",
+        "author": "威瑪獵犬漢克爸",
+        "rating": 4,
+        "date": "2026-11-25",
+        "content": "空間非常寬敞，玻璃採光罩很美，單品手沖與義式咖啡極具水準！"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "name": "睡不著 Insomnia Cafe",
+    "category": "cafe",
+    "address": "臺北市大安區泰順街60巷8號",
+    "district": "台師大 / 泰順街",
+    "lat": 25.0239,
+    "lng": 121.5312,
+    "tags": {
+      "is_ground_friendly": true,
+      "need_stroller_or_bag": false,
+      "large_dog_friendly": true,
+      "indoor_allowed": true,
+      "has_pet_menu": false,
+      "free_water_bowl": true,
+      "seat_allowed": false,
+      "has_resident_pet": false,
+      "accept_reservation": true,
+      "late_night": true,
+      "time_limit": true,
+      "has_wifi_power": true
+    },
+    "note": "泰順街藝術風不限時深夜咖啡餐酒館，營業至 01:00。",
+    "photo_url": "https://maps.googleapis.com/maps/api/streetview?size=600x400&location=25.0239,121.5312&fov=90&key=YOUR_API_KEY",
+    "phone": "02-2364-0002",
+    "opening_hours": "14:00 - 01:00",
+    "time_limit_desc": "全天不限時",
+    "cuisine_type": "深夜咖啡",
+    "is_favorite": false,
+    "friendly_rating_stars": 4.0,
+    "reviews": [
+      {
+        "id": "r_23_1",
+        "author": "夜貓子黑貓主子",
+        "rating": 4,
+        "date": "2026-10-15",
+        "content": "夜貓子的天堂！帶貓外出包放在身邊工作到半夜，放鬆不限時。"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "name": "極簡咖啡 Minimal Cafe",
+    "category": "cafe",
+    "address": "臺北市大安區泰順街2巷42號",
+    "district": "台師大 / 泰順街",
+    "lat": 25.0271,
+    "lng": 121.5318,
+    "tags": {
+      "is_ground_friendly": false,
+      "need_stroller_or_bag": true,
+      "large_dog_friendly": false,
+      "indoor_allowed": true,
+      "has_pet_menu": false,
+      "free_water_bowl": false,
+      "seat_allowed": false,
+      "has_resident_pet": true,
+      "pet_type": "店貓 (10+隻)",
+      "accept_reservation": false,
+      "late_night": false,
+      "time_limit": true,
+      "has_wifi_power": true
+    },
+    "note": "師大老字號貓咪中繼咖啡館，店內有十多隻救援店貓自由穿梭。",
+    "photo_url": "https://maps.googleapis.com/maps/api/streetview?size=600x400&location=25.0271,121.5318&fov=90&key=YOUR_API_KEY",
+    "phone": "02-2362-9734",
+    "opening_hours": "12:00 - 22:00",
+    "time_limit_desc": "全天不限時",
+    "cuisine_type": "貓咪咖啡",
+    "is_favorite": false,
+    "friendly_rating_stars": 1.0,
+    "reviews": [
+      {
+        "id": "r_24_1",
+        "author": "吸貓重度患者",
+        "rating": 4,
+        "date": "2026-11-08",
+        "content": "貓奴天堂！店貓好多隻會直接跳到大腿上睡覺，環境很靜謐。"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "name": "bistro O 避世所",
+    "category": "restaurant",
+    "address": "臺北市大安區師大路49巷3號2樓",
+    "district": "台師大 / 師大路",
+    "lat": 25.0255,
+    "lng": 121.5295,
+    "tags": {
+      "is_ground_friendly": true,
+      "need_stroller_or_bag": false,
+      "large_dog_friendly": false,
+      "indoor_allowed": true,
+      "has_pet_menu": false,
+      "free_water_bowl": true,
+      "seat_allowed": false,
+      "has_resident_pet": true,
+      "pet_type": "店貓",
+      "accept_reservation": true,
+      "late_night": true,
+      "time_limit": false,
+      "has_wifi_power": true
+    },
+    "note": "師大商圈隱藏版 2 樓深夜小酒館，有店貓坐檯，可帶寵物。",
+    "photo_url": "https://maps.googleapis.com/maps/api/streetview?size=600x400&location=25.0255,121.5295&fov=90&key=YOUR_API_KEY",
+    "phone": "02-2363-7170",
+    "opening_hours": "17:00 - 00:00",
+    "time_limit_desc": "全天不限時",
+    "cuisine_type": "餐酒館 / 簡餐",
+    "is_favorite": false,
+    "friendly_rating_stars": 3.0,
+    "reviews": [
+      {
+        "id": "r_25_1",
+        "author": "法鬥球球麻",
+        "rating": 4,
+        "date": "2026-09-19",
+        "content": "家常小酌的好地方！店貓很可愛，帶球球去喝杯調酒配水餃非常放鬆。"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "name": "貓圖咖啡 CAT.jpg",
+    "category": "cafe",
+    "address": "臺北市大安區潮洲街154號",
+    "district": "台師大 / 潮州街",
+    "lat": 25.0285,
+    "lng": 121.5271,
+    "tags": {
+      "is_ground_friendly": false,
+      "need_stroller_or_bag": true,
+      "large_dog_friendly": false,
+      "indoor_allowed": true,
+      "has_pet_menu": false,
+      "free_water_bowl": false,
+      "seat_allowed": false,
+      "has_resident_pet": true,
+      "pet_type": "店貓",
+      "accept_reservation": false,
+      "late_night": false,
+      "time_limit": true,
+      "has_wifi_power": true
+    },
+    "note": "溫馨平價不限時貓咪咖啡廳，早餐與咖啡性價比極高。",
+    "photo_url": "https://maps.googleapis.com/maps/api/streetview?size=600x400&location=25.0285,121.5271&fov=90&key=YOUR_API_KEY",
+    "phone": "02-2365-6622",
+    "opening_hours": "08:00 - 19:00",
+    "time_limit_desc": "全天不限時",
+    "cuisine_type": "平價咖啡",
+    "is_favorite": false,
+    "friendly_rating_stars": 1.0,
+    "reviews": [
+      {
+        "id": "r_26_1",
+        "author": "師大研究生阿凱",
+        "rating": 4,
+        "date": "2026-10-08",
+        "content": "咖啡跟熱壓吐司便宜好吃，店貓偶爾會巡視桌面，讀書首選。"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Sugar Man Cafe",
+    "category": "cafe",
+    "address": "臺北市大安區和平東路一段87-1號",
+    "district": "古亭 / 和平東路",
+    "lat": 25.0269,
+    "lng": 121.5255,
+    "tags": {
+      "is_ground_friendly": true,
+      "need_stroller_or_bag": false,
+      "large_dog_friendly": true,
+      "indoor_allowed": true,
+      "has_pet_menu": false,
+      "free_water_bowl": true,
+      "seat_allowed": false,
+      "has_resident_pet": false,
+      "accept_reservation": false,
+      "late_night": true,
+      "time_limit": true,
+      "has_wifi_power": true
+    },
+    "note": "傳奇深夜咖啡館，營業至凌晨 04:00，不限時，寵物可落地。",
+    "photo_url": "https://maps.googleapis.com/maps/api/streetview?size=600x400&location=25.0269,121.5255&fov=90&key=YOUR_API_KEY",
+    "phone": "02-2396-9980",
+    "opening_hours": "14:00 - 04:00",
+    "time_limit_desc": "全天不限時",
+    "cuisine_type": "深夜工作咖啡",
+    "is_favorite": false,
+    "friendly_rating_stars": 4.0,
+    "reviews": [
+      {
+        "id": "r_27_1",
+        "author": "自由接案設計師",
+        "rating": 4,
+        "date": "2026-11-30",
+        "content": "半夜趕稿好去處！帶狗狗窩在腳邊，日式炒麵跟水餃是必點宵夜。"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Yaboo 鴉埠咖啡",
+    "category": "cafe",
+    "address": "臺北市大安區永康街41巷26號",
+    "district": "東門 / 永康街",
+    "lat": 25.0302,
+    "lng": 121.5305,
+    "tags": {
+      "is_ground_friendly": true,
+      "need_stroller_or_bag": false,
+      "large_dog_friendly": false,
+      "indoor_allowed": true,
+      "has_pet_menu": false,
+      "free_water_bowl": true,
+      "seat_allowed": false,
+      "has_resident_pet": true,
+      "pet_type": "店貓 (2隻)",
+      "accept_reservation": false,
+      "late_night": true,
+      "time_limit": true,
+      "has_wifi_power": true
+    },
+    "note": "永康街指標紅門不限時咖啡館，兩隻店貓豹哥與醬油常駐，營業至 00:00。",
+    "photo_url": "https://maps.googleapis.com/maps/api/streetview?size=600x400&location=25.0302,121.5305&fov=90&key=YOUR_API_KEY",
+    "phone": "02-2391-2868",
+    "opening_hours": "12:00 - 00:00 (六日11:00開始)",
+    "time_limit_desc": "全天不限時",
+    "cuisine_type": "老宅咖啡",
+    "is_favorite": false,
+    "friendly_rating_stars": 3.0,
+    "reviews": [
+      {
+        "id": "r_28_1",
+        "author": "永康街散步族",
+        "rating": 4,
+        "date": "2026-11-14",
+        "content": "店貓很有個性會在各桌巡視，紅醬義大利麵很好吃，不限時極推。"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "name": "草泥Cafe",
+    "category": "cafe",
+    "address": "臺北市大安區樂業街17號",
+    "district": "六張犁",
+    "lat": 25.0238,
+    "lng": 121.5518,
+    "tags": {
+      "is_ground_friendly": true,
+      "need_stroller_or_bag": false,
+      "large_dog_friendly": true,
+      "indoor_allowed": true,
+      "has_pet_menu": false,
+      "free_water_bowl": true,
+      "seat_allowed": false,
+      "has_resident_pet": true,
+      "pet_type": "店狗",
+      "accept_reservation": true,
+      "late_night": false,
+      "time_limit": true,
+      "has_wifi_power": true
+    },
+    "note": "六張犁複合式藝文家具咖啡館，空間寬敞，寵物牽繩可自由落地。",
+    "photo_url": "https://maps.googleapis.com/maps/api/streetview?size=600x400&location=25.0238,121.5518&fov=90&key=YOUR_API_KEY",
+    "phone": "02-2736-2567",
+    "opening_hours": "11:30 - 19:00",
+    "time_limit_desc": "全天不限時",
+    "cuisine_type": "藝文輕食咖啡",
+    "is_favorite": false,
+    "friendly_rating_stars": 4.0,
+    "reviews": [
+      {
+        "id": "r_29_1",
+        "author": "傑克麻麻",
+        "rating": 4,
+        "date": "2026-10-25",
+        "content": "店狗邊境超級乖巧！空間擺飾很有品味，義大利麵與帕尼尼都很美味。"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "name": "大安森林公園",
+    "category": "park",
+    "address": "臺北市大安區新生南路二段1號",
+    "district": "捷運大安森林公園站",
+    "lat": 25.0311,
+    "lng": 121.5358,
+    "tags": {
+      "is_ground_friendly": true,
+      "need_stroller_or_bag": false,
+      "large_dog_friendly": true,
+      "indoor_allowed": false,
+      "has_pet_menu": false,
+      "free_water_bowl": true,
+      "seat_allowed": false,
+      "has_resident_pet": false,
+      "accept_reservation": false,
+      "late_night": true,
+      "time_limit": true,
+      "has_wifi_power": false
+    },
+    "note": "市中心最廣闊放風綠地，全區繫牽繩即可自由散步野餐，24小時開放。",
+    "photo_url": "https://maps.googleapis.com/maps/api/streetview?size=600x400&location=25.0311,121.5358&fov=90&key=YOUR_API_KEY",
+    "phone": "02-2700-3499 (公園管理所)",
+    "opening_hours": "24 小時開放",
+    "time_limit_desc": "全天不限時",
+    "cuisine_type": "市中心綠地",
+    "is_favorite": false,
+    "friendly_rating_stars": 5.0,
+    "reviews": [
+      {
+        "id": "r_30_1",
+        "author": "大安區遛狗俱樂部",
+        "rating": 5,
+        "date": "2026-12-08",
+        "content": "每天早晚毛孩聚會放風的好去處，步道平整好走，大狗小狗都能找到玩伴！"
+      }
+    ]
+  }
+]

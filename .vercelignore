@@ -1,0 +1,8 @@
+.env*
+*.md
+S__*.jpg
+stores.json
+stores-v2*
+*.tsbuildinfo
+.next
+node_modules

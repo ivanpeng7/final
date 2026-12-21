@@ -8,7 +8,7 @@ import { Details } from "./detail";
 import { FilterPanel } from "./filters";
 import { MapCards, PlaceMap } from "./place-map";
 import { filterPlaces, initialFilters, readLocal, saveLocal, type Filters, type Place } from "./places";
-import { celebrate, Count, EmptyAnimation, Onboarding, PlaceCard } from "./widgets";
+import { celebrate, Count, EmptyAnimation, FavoritesGuide, Onboarding, PlaceCard } from "./widgets";
 import { loadProfile, PetMenu, profileKey } from "./pet-profile";
 
 const favoriteKey = "pet_map_favorites";
@@ -152,10 +152,14 @@ function Directory({ places }: { places: Place[] }) {
       <div className="workspace">
         <FilterPanel filters={filters} change={change} total={matches.length} cuisines={cuisines} />
         <main ref={main} className={mapView ? "map-view" : ""}>
-          <div className="banner">
-            <h1>大安區寵物友善地圖</h1>
-            <p>帶著毛孩，一起探索台北的友善角落。</p>
-          </div>
+          {filters.favoritesOnly ? (
+            <FavoritesGuide example={places.find(place => place.id === 3)} />
+          ) : (
+            <div className="banner">
+              <h1>大安區寵物友善地圖</h1>
+              <p>帶著毛孩，一起探索台北的友善角落。</p>
+            </div>
+          )}
           <div className="toolbar">
             <h2 aria-live="polite">{filters.favoritesOnly ? "已收藏" : "找到"} <Count count={matches.length} /> 個地點</h2>
             <div className="modes">

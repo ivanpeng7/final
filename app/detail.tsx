@@ -3,7 +3,7 @@ import {
   Camera, Check, Clock3, Flag, MapPin, Navigation, Phone, Share2, Timer,
   TriangleAlert, X, Star, MessageCircle, PawPrint,
 } from "lucide-react";
-import { rules, readLocal, reportOptions, type Place, type Review } from "./places";
+import { rules, readLocal, reportDetailsLimit, reportOptions, type Place, type Review } from "./places";
 import { Dialog, Favorite, Photo, Rating, type FavoriteProps } from "./widgets";
 import { PlaceMap } from "./place-map";
 import { streetViewUrl } from "./street-view";
@@ -40,24 +40,47 @@ function useSubmission(url: string) {
   return {pending, error, send};
 }
 
-function Report({ id, close, sent }: { id: number; close: () => void; sent: () => void }) {
+function Report({ place, close, sent }: { place: Place; close: () => void; sent: () => void }) {
   const [chosen, setChosen] = useState<string[]>([]);
-  const {pending, error, send} = useSubmission("/api/stores/" + id + "/reports");
+  const [details, setDetails] = useState("");
+  const {pending, error, send} = useSubmission("/api/stores/" + place.id + "/reports");
   return (
-    <Dialog title="回報異動" close={close}>
+    <Dialog className="report-dialog" title="回報異動" close={close}>
       <form className="report" onSubmit={async event => {
         event.preventDefault();
-        if (await send({reasons: chosen})) sent();
+        if (!pending && chosen.length && await send({ reasons: chosen, details: details.trim() })) sent();
       }}>
-        <h2>回報異動</h2>
-        <p>哪些資訊需要更新？可複選，送出後由管理者查看。</p>
-        {reportOptions.map(option => (
-          <label key={option}><input type="checkbox" disabled={pending} checked={chosen.includes(option)}
-            onChange={e => setChosen(e.target.checked ? [...chosen, option] : chosen.filter(c => c !== option))} />
-            {option}</label>
-        ))}
+        <div className="report-heading">
+          <h2><Flag />回報異動</h2>
+          <p>{place.name}</p>
+        </div>
+        <div className="report-columns">
+          <fieldset disabled={pending}>
+            <legend>異動項目 <small>至少選一項，可複選</small></legend>
+            <div className="report-options">
+              {reportOptions.map(option => (
+                <label key={option}>
+                  <input type="checkbox" checked={chosen.includes(option)}
+                    onChange={e => setChosen(e.target.checked ? [...chosen, option] : chosen.filter(c => c !== option))} />
+                  {option}
+                </label>
+              ))}
+            </div>
+          </fieldset>
+          <div className="report-description">
+            <label htmlFor="report-details">詳細說明 <small>選填</small></label>
+            <textarea id="report-details" name="details" disabled={pending} rows={6}
+              placeholder="例如，店家公告週一公休，週二到週日營業至晚上 8 點。"
+              value={details} maxLength={reportDetailsLimit} aria-describedby="report-count"
+              onChange={e => setDetails(e.target.value)} />
+            <small id="report-count">{details.length} / {reportDetailsLimit} 字</small>
+          </div>
+        </div>
         {error && <p role="alert">{error}</p>}
-        <button className="primary" disabled={pending || !chosen.length}>{pending ? "送出中…" : "送出回報"}</button>
+        <div className="report-footer">
+          <small>回報僅供管理者查看，不會公開。</small>
+          <button className="primary" disabled={pending || !chosen.length}>{pending ? "送出中…" : "送出回報"}</button>
+        </div>
       </form>
     </Dialog>
   );
@@ -255,7 +278,7 @@ export function Details({ place, profile, close, ...favorite }: FavoriteProps & 
         <Reviews place={place} />
       </div>
       {reported && <div role="status" className="report-toast"><Check />已收到回報，謝謝你的提醒！</div>}
-      {report && <Report id={place.id} close={() => setReport(false)} sent={() => {
+      {report && <Report place={place} close={() => setReport(false)} sent={() => {
         setReport(false);
         setReported(true);
       }} />}

@@ -7,6 +7,7 @@ import type data from "@/stores-v3.json";
 export type Place = (typeof data)[number];
 export type Review = Place["reviews"][number];
 export const reportOptions = ["電話或地址", "營業時間", "用餐限時", "寵物友善條款", "已歇業或搬遷"];
+export const reportDetailsLimit = 500;
 export type Tag = Exclude<keyof Place["tags"], "pet_type">;
 export const rules: [Tag, string, string, LucideIcon][] = [
   ["is_ground_friendly", "可落地", "不可落地", PawPrint],

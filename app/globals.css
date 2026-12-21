@@ -31,7 +31,7 @@ h2 { font-size: 22px; }
 h3 { font-size: 18px; }
 header, nav, .brand, .search, .toolbar, .modes, .filter-title, .card-title,
 .district, .badges, .rating, .checks label, .handle, .handle span, .detail-meta,
-.details h3, dt, .stars, .reviews article > div, .guide-nav, .report label, .sheet-actions {
+.details h3, dt, .stars, .reviews article > div, .guide-nav, .sheet-actions {
   display: flex; align-items: center; gap: 8px;
 }
 nav button, .modes button, .cuisines button, .filter-title h2, .badges > span, .circle, .primary,
@@ -146,6 +146,21 @@ main { flex: 1; min-width: 0; padding: var(--gap); container-type: inline-size; 
 }
 .banner h1 { font-size: clamp(23px, 3.95cqw, 54px); color: #093936; font-weight: 900; letter-spacing: .025em; }
 .banner p { font-size: clamp(14px, 1.75cqw, 23px); color: #486263; margin-top: 5px; letter-spacing: .07em; font-weight: 600; }
+.favorites-guide {
+  display: grid; grid-template-columns: minmax(0, 1fr) 240px; align-items: center; flex: none;
+  gap: 28px; padding: 22px 28px; border-radius: 16px; color: #093936; background: #e0f6f2;
+}
+.favorites-guide h1 { display: flex; align-items: center; gap: 10px; font-size: 25px; }
+.favorites-guide h1 svg { width: 24px; color: #dc3657; fill: currentColor; }
+.favorites-guide p { margin-top: 6px; line-height: 1.7; color: #315653; font-size: 15px; }
+.rating-example { padding-left: 24px; border-left: 1px solid #a8d9d0; font-size: 14px; }
+.rating-example > div { display: flex; align-items: center; justify-content: space-between; margin-top: 4px; }
+@container (max-width: 680px) {
+  .favorites-guide { grid-template-columns: 1fr; padding: 16px; gap: 12px; }
+  .favorites-guide h1 { font-size: 21px; }
+  .favorites-guide p { font-size: 14px; }
+  .rating-example { border: 0; border-top: 1px solid #a8d9d0; padding: 10px 0 0; }
+}
 .toolbar { min-height: 84px; justify-content: space-between; }
 .toolbar h2 { font-size: clamp(18px, 2.1cqw, 24px); }
 .count { font-size: 1.32em; color: var(--green); font-variant-numeric: tabular-nums; }
@@ -238,7 +253,7 @@ main { flex: 1; min-width: 0; padding: var(--gap); container-type: inline-size; 
 .stars i { position: absolute; inset: 0; display: flex; overflow: hidden; }
 .stars svg { width: 18px; height: 18px; color: #dae0e1; fill: currentColor; }
 .stars span:last-child { margin-right: 5px; }
-.details p, .guide p, .report p { margin: 12px 0; color: var(--muted); line-height: 1.7; }
+.details p, .guide p { margin: 12px 0; color: var(--muted); line-height: 1.7; }
 .details h3 { margin: 20px 0 12px; }
 .details h3 svg, dt svg { color: var(--green); }
 dl { display: grid; grid-template-columns: max-content 1fr; gap: 12px 15px; font-size: 15px; margin: 20px 0; }
@@ -255,15 +270,15 @@ dt { font-weight: 600; align-self: start; }
 .reviews article { border-bottom: 1px solid var(--line); padding: 10px 0; overflow-wrap: anywhere; }
 .reviews article > div, .guide-nav { justify-content: space-between; }
 small { color: var(--muted); }
-.reviews form, .report { display: grid; gap: 12px; }
-.details input, select, textarea { min-width: 0; border: 1px solid #cbd6d5; border-radius: 8px; padding: 10px; width: 100%; resize: vertical; }
+.reviews form { display: grid; gap: 12px; }
+.details input:not([type=checkbox]), select, textarea { min-width: 0; border: 1px solid #cbd6d5; border-radius: 8px; padding: 10px; width: 100%; resize: vertical; }
 select { margin-left: 10px; width: auto; background: white; }
 [role=status]:not(:empty) { color: var(--green); margin: 10px 0; font-weight: 600; }
 dialog { width: min(420px, 92vw); max-height: 92dvh; border: 0; color: inherit; padding: 0; border-radius: 20px; box-shadow: 0 20px 70px #05232942; }
 dialog::backdrop, .sheet-shade { background: #122b3291; }
 .dialog-content { position: relative; }
 .guide-art { background: #e0f6f2 url(/pets.webp) right bottom / auto 94% no-repeat; height: 165px; }
-.guide-body, .report { padding: 24px 28px 28px; }
+.guide-body { padding: 24px 28px 28px; }
 .guide-body { text-align: center; }
 .guide-body p { min-height: 82px; text-align: left; }
 .dots { display: flex; justify-content: center; gap: 7px; margin-bottom: 14px; }
@@ -272,7 +287,36 @@ dialog::backdrop, .sheet-shade { background: #122b3291; }
 .guide-nav { margin-top: 22px; }
 .guide-nav .primary { width: 63%; }
 .guide-nav button:first-child { padding: 10px; }
-.report label { cursor: pointer; min-height: 32px; }
+.report-dialog { width: min(740px, 94vw); max-width: 94vw; overscroll-behavior: contain; }
+.report { padding: 24px 28px; }
+.report-heading { padding-right: 36px; }
+.report-heading h2, .report-options label, .report-footer { display: flex; align-items: center; gap: 10px; }
+.report-heading svg { color: var(--green); width: 23px; }
+.report-heading p { margin: 3px 0 0; font-size: 15px; overflow-wrap: anywhere; }
+.report-columns { display: grid; grid-template-columns: 255px minmax(0, 1fr); gap: 28px; margin: 20px 0; }
+.report fieldset { margin: 0; border: 0; padding: 0; min-width: 0; }
+.report legend, .report-description label { padding: 0; font-weight: 700; }
+.report small { font-size: 13px; font-weight: 400; }
+.report-options { display: grid; gap: 5px; margin-top: 10px; }
+.report-options label {
+  min-height: 40px; padding: 6px 12px; border: 1px solid var(--line); border-radius: 9px;
+  cursor: pointer; font-size: 15px;
+}
+.report-options label:has(:checked) { color: #00665b; border-color: var(--mint); background: var(--light); }
+.report-description { display: flex; flex-direction: column; min-width: 0; }
+.report-description textarea { flex: 1 0 auto; padding: 12px; line-height: 1.6; margin: 10px 0 4px; }
+#report-count { text-align: right; font-variant-numeric: tabular-nums; }
+.report [role=alert] { color: #a52e3a; }
+.report-footer { justify-content: space-between; padding-top: 18px; border-top: 1px solid var(--line); }
+.report-footer button { min-width: 150px; }
+@media (max-width: 650px) {
+  .report { padding: clamp(14px, 4.5vw, 18px); }
+  .report-columns { grid-template-columns: minmax(0, 1fr); gap: 14px; margin: 14px 0; }
+  .report-options { grid-template-columns: 1fr 1fr; gap: 6px; }
+  .report-options label { padding: 6px; gap: 4px; font-size: 14px; }
+  .report-description textarea { height: 108px; }
+  .report-footer { flex-direction: column; align-items: stretch; padding-top: 12px; }
+}
 
 @media (max-width: 1250px) {
   header { padding: 0 20px; }

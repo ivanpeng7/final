@@ -113,8 +113,28 @@ export function Favorite({ favorite, toggle, name }: FavoriteProps & {name: stri
   </button>;
 }
 
-export function Rating({ value }: { value: number }) {
-  return <span className="rating" aria-label={`友善度 ${value} 星`}><Star />{value.toFixed(1)}</span>;
+export function Rating({ value, label = "友善度" }: { value: number; label?: string }) {
+  return <span className="rating" role="img" aria-label={`${label} ${value} 星`}><Star />{value.toFixed(1)}</span>;
+}
+
+export function FavoritesGuide({ example }: { example?: Place }) {
+  const review = example?.reviews[0];
+  return (
+    <section className="favorites-guide" aria-labelledby="favorites-title">
+      <div>
+        <h1 id="favorites-title"><Heart />我的收藏</h1>
+        <p><strong>評分標準</strong>　卡片上的 0～5 星代表本站收錄的寵物友善度，星數越高越友善。
+          飼主評價是個別到訪心得，不會改變卡片星等。</p>
+      </div>
+      {example && review && (
+        <div className="rating-example">
+          <strong>以 {example.name} 為例</strong>
+          <div><span>地點友善度</span><Rating value={example.friendly_rating_stars} /></div>
+          <div><span>一位飼主的評價</span><Rating label="飼主評價" value={review.rating} /></div>
+        </div>
+      )}
+    </section>
+  );
 }
 
 const shortLabels: Partial<Record<keyof Place["tags"], string>> = {

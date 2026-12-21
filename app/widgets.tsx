@@ -5,7 +5,7 @@ import { illustration, rules, type Place } from "./places";
 
 declare global {
   interface Window {
-    confetti?: (options: object) => void;
+    confetti?: { (options: object): void; reset(): void };
     countUp?: { CountUp: new (target: HTMLElement, end: number, config: object) => {
       start(): void; reset(): void; error: string;
     }};
@@ -34,8 +34,8 @@ export function Dialog({ title, close, children, className = "" }: {
 
 const steps = [
   ["找出適合毛孩的地點", "勾選可落地、大型犬友善等條件。選擇公園綠地時，會自動清除餐廳分類和不適用的條件。"],
-  ["出門前，先看店家規定", "點開地點，查看營業時間和用餐限制。按「查看街景」了解周邊環境，也能直接撥電話向店家確認。"],
-  ["分享你和毛孩的體驗", "看看其他飼主的評價，也可以公開分享心得。發現資訊有變動時，點選「回報異動」通知管理者。"],
+  ["毛孩避坑相容器", "點「我的毛孩」填寫體型、配備、個性或用餐需求。點開地點就能看到比對結果，例如只有牽繩卻需要推車。所有欄位都可選填。"],
+  ["看街景，分享出訪心得", "點「查看街景」確認入口，查看限時規定或撥電話詢問。到訪後可以公開留言，發現資料有誤時請按「回報異動」。"],
 ];
 
 export function Onboarding({ close }: {close: () => void}) {
@@ -100,6 +100,12 @@ export function Photo({ place, eager = false }: { place: Place; eager?: boolean 
 
 export type FavoriteProps = { favorite: boolean; toggle: () => void };
 
+export function celebrate() {
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  window.confetti?.({ particleCount: 40, spread: 60, origin: { y: 0.8 },
+    colors: ["#2EC4B6", "#FF9F1C", "#E71D36"] });
+}
+
 export function Favorite({ favorite, toggle, name }: FavoriteProps & {name: string}) {
   return <button className="circle favorite" aria-pressed={favorite}
     aria-label={(favorite ? "取消收藏 " : "收藏 ") + name} onClick={toggle}>
@@ -116,14 +122,14 @@ const shortLabels: Partial<Record<keyof Place["tags"], string>> = {
   indoor_allowed: "可入室內", free_water_bowl: "有水碗",
 };
 
-export function PlaceCard({ place, active, open, ...favorite }: FavoriteProps & {
-  place: Place; active: boolean; open: () => void;
+export function PlaceCard({ place, active, open, eager, ...favorite }: FavoriteProps & {
+  place: Place; active: boolean; open: () => void; eager: boolean;
 }) {
   const badges = rules.filter(([tag]) => place.tags[tag]).slice(0, 3);
   return (
     <article className={"card" + (active ? " active" : "")}>
       <button className="card-main" onClick={open} aria-label={"查看 " + place.name}>
-        <Photo place={place} />
+        <Photo place={place} eager={eager} />
         <div className="card-body">
           <div className="card-title">
             <strong className={place.name.length > 24 ? "long-name" : ""}>{place.name}</strong>

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "毛孩地圖｜大安區寵物友善地圖",
+  title: "毛孩不踩雷 Paw Go !｜大安區寵物友善地圖",
   description: "查詢台北市大安區的寵物友善餐廳、咖啡店與公園，找出適合毛孩的去處。",
 };
 

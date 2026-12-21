@@ -55,11 +55,11 @@ export function filterPlaces(places: Place[], filters: Filters, favorites: numbe
 }
 
 const pictures: Record<number, string> = {
-  1: "bistro", 2: "burger", 3: "cat", 4: "bar", 5: "gohan", 6: "modern",
-  7: "coffee", 8: "garden", 9: "bar", 10: "terrace", 11: "dessert", 12: "modern",
-  13: "bistro", 14: "terrace", 15: "garden", 16: "dog-park", 17: "modern",
-  18: "bistro", 19: "terrace", 20: "garden", 21: "burger", 22: "coffee",
-  23: "bar", 24: "cat", 25: "bistro", 26: "garden", 27: "coffee", 28: "cat",
+  1: "bistro", 2: "burger", 3: "cat", 4: "bar", 6: "modern",
+  7: "coffee", 8: "garden", 9: "bar", 10: "terrace",
+  13: "bistro", 14: "terrace", 16: "dog-park", 17: "modern",
+  18: "bistro", 21: "burger", 22: "coffee",
+  24: "cat", 26: "garden", 27: "coffee", 28: "cat",
   29: "terrace", 30: "forest",
 };
 

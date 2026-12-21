@@ -6,6 +6,8 @@ import {
 import { rules, readLocal, reportOptions, type Place, type Review } from "./places";
 import { Dialog, Favorite, Photo, Rating, type FavoriteProps } from "./widgets";
 import { PlaceMap } from "./place-map";
+import { streetViewUrl } from "./street-view";
+import { Compatibility, type PetProfile } from "./pet-profile";
 
 function useSubmission(url: string) {
   const [pending, setPending] = useState(false);
@@ -143,13 +145,36 @@ function Reviews({ place }: {place: Place}) {
   );
 }
 
-export function Details({ place, close, ...favorite }: FavoriteProps & { place: Place; close: () => void }) {
+const termOrder = { yes: 0, warn: 1, no: 2 };
+
+function getTerms(place: Place) {
+  return rules.map(([tag, yes, no]) => {
+    const enabled = place.tags[tag];
+    const holiday = tag === "time_limit" && !enabled && place.time_limit_desc.includes("假日");
+    const restriction = tag === "need_stroller_or_bag" || tag === "time_limit";
+    const status = restriction ? (enabled || holiday ? "warn" : "yes") : (enabled ? "yes" : "no");
+    const label = holiday ? "假日有限時" : enabled ? yes : no;
+    return { tag, status, label } as const;
+  }).sort((a, b) => termOrder[a.status] - termOrder[b.status]);
+}
+
+export function Details({ place, profile, close, ...favorite }: FavoriteProps & {
+  place: Place; profile: PetProfile; close: () => void;
+}) {
   const [report, setReport] = useState(false);
   const [message, setMessage] = useState("");
+  const [reported, setReported] = useState(false);
+  useEffect(() => {
+    if (!reported) return;
+    const timer = setTimeout(() => setReported(false), 3000);
+    return () => clearTimeout(timer);
+  }, [reported]);
   const [manualLink, setManualLink] = useState("");
   const panel = useRef<HTMLDivElement>(null);
   const locations = useMemo(() => [place], [place]);
   const coordinates = [place.lat, place.lng].join(",");
+  const address = place.address?.trim();
+  const streetView = streetViewUrl(address);
   useEffect(() => {
     const previous = document.activeElement;
     panel.current?.focus({preventScroll: true});
@@ -178,10 +203,14 @@ export function Details({ place, close, ...favorite }: FavoriteProps & { place: 
       onKeyDown={e => { if (e.key === "Escape" && !report) close(); }}>
       <div className="detail-hero">
         <Photo place={place} eager />
+        {streetView && <a className="street-shortcut" href={streetView} target="_blank" rel="noreferrer">
+          <Camera />查看街景
+        </a>}
         <button className="circle back" aria-label="關閉詳情" onClick={close}><X /></button>
         <Favorite {...favorite} name={place.name} />
       </div>
       <div className="detail-content">
+        {Object.keys(profile).length > 0 && <Compatibility place={place} profile={profile} />}
         <h2>{place.name}</h2>
         <div className="detail-meta">
           <span className="stars" aria-label={`寵物友善度 ${place.friendly_rating_stars} 星`}>
@@ -191,15 +220,24 @@ export function Details({ place, close, ...favorite }: FavoriteProps & { place: 
           {place.cuisine_type}
         </div>
         <p>{place.note}</p>
+        {!Object.keys(profile).length && <button className="check-pet" popoverTarget="pet-profile">
+          <PawPrint />填寫我的毛孩，比對友善條款
+        </button>}
         <dl>
           <dt><Phone />聯絡電話</dt><dd><a href={"tel:" + place.phone.split(" ")[0]}>{place.phone}</a></dd>
           <dt><Clock3 />營業時間</dt><dd>{place.opening_hours}</dd>
           <dt><Timer />時間限制</dt><dd>{place.time_limit_desc}</dd>
-          <dt><MapPin />地址</dt><dd>{place.address}</dd>
+          <dt><MapPin />地址</dt><dd>{address || "未提供地址，無法查看街景"}</dd>
         </dl>
         <div className="actions">
           <a className="primary" href={"https://www.google.com/maps/dir/?api=1&destination=" + coordinates} target="_blank" rel="noreferrer"><Navigation />Google 地圖導航</a>
-          <a href={"https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=" + coordinates} target="_blank" rel="noreferrer"><Camera />查看街景</a>
+          {streetView ? (
+            <a href={streetView} target="_blank" rel="noreferrer" title="開啟此地址在 Google 地圖上的街景">
+              <Camera />查看街景
+            </a>
+          ) : (
+            <button disabled><Camera />暫無街景</button>
+          )}
           <button onClick={share}><Share2 />分享</button>
           <button onClick={() => setReport(true)}><Flag />回報異動</button>
         </div>
@@ -207,24 +245,19 @@ export function Details({ place, close, ...favorite }: FavoriteProps & { place: 
         {manualLink && <input readOnly aria-label="地點連結" value={manualLink} onFocus={e => e.target.select()} />}
         <h3><PawPrint />寵物友善條款</h3>
         <div className="terms">
-          {rules.map(([tag, yes, no]) => {
-            const enabled = place.tags[tag];
-            const holiday = tag === "time_limit" && !enabled && place.time_limit_desc.includes("假日");
-            const caution = holiday || (enabled && (tag === "need_stroller_or_bag" || tag === "time_limit"));
-            const allowed = tag === "need_stroller_or_bag" || tag === "time_limit" || enabled;
-            const Icon = caution ? TriangleAlert : allowed ? Check : X;
-            return <span key={tag} className={caution ? "warn" : allowed ? "yes" : "no"}>
-              <Icon />{holiday ? "假日有限時" : enabled ? yes : no}
-            </span>;
+          {getTerms(place).map(({ tag, status, label }) => {
+            const Icon = status === "warn" ? TriangleAlert : status === "yes" ? Check : X;
+            return <span key={tag} className={status}><Icon />{label}</span>;
           })}
         </div>
         {place.tags.pet_type && <p>店內毛孩・{place.tags.pet_type}</p>}
         <PlaceMap compact places={locations} selected={place} />
         <Reviews place={place} />
       </div>
+      {reported && <div role="status" className="report-toast"><Check />已收到回報，謝謝你的提醒！</div>}
       {report && <Report id={place.id} close={() => setReport(false)} sent={() => {
         setReport(false);
-        setMessage("已收到回報，謝謝你的提醒！");
+        setReported(true);
       }} />}
     </div>
   );

@@ -24,7 +24,7 @@ export function FilterPanel({ filters, change, total, cuisines }: {
   const park = filters.category === "park";
   const applied = filters.tags.length + Number(filters.category !== "all") +
     Number(!!filters.cuisine) + Number(!!filters.search.trim()) + Number(filters.favoritesOnly);
-  const choices = more ? cuisines : Object.keys(quickChoices);
+  const choices = more ? cuisines : Object.keys(quickChoices).filter(name => cuisines.includes(name));
   function categoryChange(category: Filters["category"]) {
     if (category === "park") {
       setMore(false);

@@ -7,6 +7,7 @@ import type data from "@/stores-v3.json";
 export type Place = (typeof data)[number];
 export type Review = Place["reviews"][number];
 export const reportOptions = ["電話或地址", "營業時間", "用餐限時", "寵物友善條款", "已歇業或搬遷"];
+export const reportDetailsLimit = 500;
 export type Tag = Exclude<keyof Place["tags"], "pet_type">;
 export const rules: [Tag, string, string, LucideIcon][] = [
   ["is_ground_friendly", "可落地", "不可落地", PawPrint],
@@ -55,11 +56,11 @@ export function filterPlaces(places: Place[], filters: Filters, favorites: numbe
 }
 
 const pictures: Record<number, string> = {
-  1: "bistro", 2: "burger", 3: "cat", 4: "bar", 5: "gohan", 6: "modern",
-  7: "coffee", 8: "garden", 9: "bar", 10: "terrace", 11: "dessert", 12: "modern",
-  13: "bistro", 14: "terrace", 15: "garden", 16: "dog-park", 17: "modern",
-  18: "bistro", 19: "terrace", 20: "garden", 21: "burger", 22: "coffee",
-  23: "bar", 24: "cat", 25: "bistro", 26: "garden", 27: "coffee", 28: "cat",
+  1: "bistro", 2: "burger", 3: "cat", 4: "bar", 6: "modern",
+  7: "coffee", 8: "garden", 9: "bar", 10: "terrace",
+  13: "bistro", 14: "terrace", 16: "dog-park", 17: "modern",
+  18: "bistro", 21: "burger", 22: "coffee",
+  24: "cat", 26: "garden", 27: "coffee", 28: "cat",
   29: "terrace", 30: "forest",
 };
 

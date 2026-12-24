@@ -26,6 +26,7 @@ async function connect() {
       reasons jsonb NOT NULL,
       created_at timestamptz NOT NULL DEFAULT now()
     )`,
+    sql`ALTER TABLE pet_reports ADD COLUMN IF NOT EXISTS details text`,
   ]);
   return sql;
 }
